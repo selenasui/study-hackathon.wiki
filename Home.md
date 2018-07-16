@@ -22,13 +22,13 @@ Welcome to the study-hackathon wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Provides a platform for students at UC Berkeley to find study groups based on subject. 
 
 #### Audience
-[who is this app targeting?]
+Students at UC Berkeley. 
 
 #### Experience
-[how will your users interact with this app?]
+As a normal Berkeley student, I want to find people studying the same subject as me that I can work with, so that I can study productively. 
 
 [Back to top ^](#)
 
