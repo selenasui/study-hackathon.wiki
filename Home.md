@@ -11,10 +11,10 @@ Welcome to the study-hackathon wiki!
     * [Controllers](#controllers)
     * [Other](#other)
   * [MVP Milestones](#mvp-milestones)
-    * [Tuesday - Start Coding](#tuesday-start-coding)
-    * [Wednesday - Usable Build](#wednesday-usable-build)
-    * [Thursday - Finish Features](#thursday-finish-features)
-    * [Friday - Polish](#friday-polish)
+    * [Tuesday - Start Coding](#tuesday---start-coding)
+    * [Wednesday - Usable Build](#wednesday---usable-build)
+    * [Thursday - Finish Features](#thursday---finish-features)
+    * [Friday - Polish](#friday---polish)
 
 ---
 
