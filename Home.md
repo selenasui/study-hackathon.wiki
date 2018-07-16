@@ -6,16 +6,15 @@ Welcome to the study-hackathon wiki!
     * [Audience](#audience)
     * [Experience](#experience)
   * [Technical](#technical)
-    * [Screens](#Screens)
-    * [External services](#external-services)
-    * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
+    * [Models](#models)
+    * [Views](#views)
+    * [Controllers](#controllers)
+    * [Other](#other)
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1)
-    * [Week 2](#week-2)
-    * [Week 3](#week-3)
-    * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
+    * [Tuesday - Start Coding](#tuesday-start-coding)
+    * [Wednesday - Usable Build](#wednesday-usable-build)
+    * [Thursday - Finish Features](#thursday-finish-features)
+    * [Friday - Polish](#friday-polish)
 
 ---
 
@@ -36,13 +35,13 @@ As a normal Berkeley student, I want to find people studying the same subject as
 
 ### Technical
 
-#### Screens
+#### Models
 * [list the different screens used in the app]
 
-#### External services
+#### Views
 * [list which APIs or external services will your app use?]
 
-#### Views, View Controllers, and other Classes
+#### Controllers
 * Views
   * [list all views you will need]
 * View Controllers
@@ -50,7 +49,7 @@ As a normal Berkeley student, I want to find people studying the same subject as
 * Other Classes
   * [list any other classes you will need]
 
-#### Data models
+#### Other
 * [list all Firebase data models your app will need]
 
 [Back to top ^](#)
@@ -60,26 +59,16 @@ As a normal Berkeley student, I want to find people studying the same subject as
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
-_planning your app_
+#### Tuesday - Start Coding
 * [goals for the week]
 
-#### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
+#### Wednesday - Usable Build
 * [goals for the week, should be finishing all core features]
 
-#### Week 5
-_starting the polish_
+#### Thursday - Finish Features
 * [goals for the week]
 
-#### Week 6
-_submitting to the App Store_
+#### Friday - Polish
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
