@@ -44,15 +44,14 @@ As a normal Berkeley student, I want to find people studying the same subject as
 * PostHeaderCell
 * PostDescriptionCell
 * PostActionCell
-* BrowsePostTableViewCell
 * SubjectTableViewCell
 
 #### Controllers
 * LoginViewController
 * CreateUsernameViewController
 * SubjectViewController
-* BrowsePostViewController
-* DisplayPostViewController
+* ChannelViewController
+* PostViewController
 
 #### Other
 * UserService
