@@ -49,8 +49,8 @@ As a normal Berkeley student, I want to find people studying the same subject as
 #### Controllers
 * LoginViewController
 * CreateUsernameViewController
-* SubjectViewController
-* ChannelViewController
+* SubjectTableViewController
+* ChannelTableViewController
 * PostViewController
 
 #### Other
