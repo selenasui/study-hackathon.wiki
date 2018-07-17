@@ -56,7 +56,7 @@ As a normal Berkeley student, I want to find people studying the same subject as
 #### Other
 * UserService
 * PostService
-* AttendService
+* JoinService
 
 [Back to top ^](#)
 
