@@ -36,21 +36,28 @@ As a normal Berkeley student, I want to find people studying the same subject as
 ### Technical
 
 #### Models
-* [list the different screens used in the app]
+* User
+* Subject
+* Post
 
 #### Views
-* [list which APIs or external services will your app use?]
+* PostHeaderCell
+* PostDescriptionCell
+* PostActionCell
+* BrowsePostTableViewCell
+* SubjectTableViewCell
 
 #### Controllers
-* Views
-  * [list all views you will need]
-* View Controllers
-  * [list all view controllers you will need]
-* Other Classes
-  * [list any other classes you will need]
+* LoginViewController
+* CreateUsernameViewController
+* SubjectViewController
+* BrowsePostViewController
+* DisplayPostViewController
 
 #### Other
-* [list all Firebase data models your app will need]
+* UserService
+* PostService
+* AttendService
 
 [Back to top ^](#)
 
@@ -60,15 +67,20 @@ As a normal Berkeley student, I want to find people studying the same subject as
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Tuesday - Start Coding
-* [goals for the week]
+* Finish MVP
 
 #### Wednesday - Usable Build
-* [goals for the week, should be finishing all core features]
+* Debug MVP
+* Implement sidebar for subjects and populate welcome page
+* Log out feature
+* Add post dismissing feature
 
 #### Thursday - Finish Features
-* [goals for the week]
+* Debug features
+* Beautify product
 
 #### Friday - Polish
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Debug
+* Catch up on unfinished work or new features
 
 [Back to top ^](#)
